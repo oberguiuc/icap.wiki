@@ -1,6 +1,6 @@
 Welcome to the ICAP wiki!
 
-![https://github.com/lanusgithub/icap/web/icap.png](/lanusgithub/icap/web/icap.png)
+![](https://github.com/lanusgithub/icap/web/icap.png)
 
 # Versions
 
