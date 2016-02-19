@@ -2,6 +2,8 @@ Welcome to the ICAP wiki!
 
 ![](https://raw.githubusercontent.com/lanusgithub/icap/master/web/icap.png)
 
+![](https://raw.githubusercontent.com/lanusgithub/icap/master/web/drawing.png)
+
 # Versions
 
 Currently version 2.0 is in progress and is represented by the Github repository.  Version 1.6 is available in binary form from https://github.com/lanusgithub/icap/raw/master/Releases/ICAP-1.6.zip
