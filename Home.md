@@ -10,7 +10,11 @@ Currently version 2.0 is in progress and is represented by the Github repository
 
 # Examples
 
-https://raw.githubusercontent.com/obergshavefun/icap/master/Build/geometry_test.inp
+Tutorial data for version 1.6 is available here:
+
+https://raw.githubusercontent.com/obergshavefun/icap/master/Releases/tutorial.inp
+
+Contained within the zip file is a PDF file that provides a detailed walk-through of the program.  To run the program, simply open the example input file and press the run button.
 
 # Building ICAP
 
