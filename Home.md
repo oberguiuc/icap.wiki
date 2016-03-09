@@ -14,6 +14,8 @@ Tutorial data for version 1.6 is available from https://github.com/obergshavefun
 
 Contained within the zip file is a PDF file that provides a detailed walk-through of the program.  To run the program, simply open the example input file and press the run button.
 
+In addition, an example conveyance analysis with comparison to HEC-RAS and hand calculations was performed.  The report is available at https://github.com/obergshavefun/icap/raw/master/Releases/ICAP_conveyance_analysis.pdf
+
 # Building ICAP
 
 ## Clone the Git repository
