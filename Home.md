@@ -1,8 +1,8 @@
 Welcome to the ICAP wiki!
 
-![](https://raw.githubusercontent.com/obergshavefun/icap/master/web/icap.png)
+![](https://raw.githubusercontent.com/obergshavefun/icap/wiki/web/icap.png)
 
-![](https://raw.githubusercontent.com/obergshavefun/icap/master/web/drawing.png)
+![](https://raw.githubusercontent.com/obergshavefun/icap/wiki/web/drawing.png)
 
 # Versions
 
