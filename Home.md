@@ -1,20 +1,20 @@
 Welcome to the ICAP wiki!
 
-![](https://raw.githubusercontent.com/obergshavefun/icap/master/blob/web/icap.png)
+![](https://github.com/obergshavefun/icap/blob/master/web/icap.png?raw=true)
 
-![](https://raw.githubusercontent.com/obergshavefun/icap/master/blob/web/drawing.png)
+![](https://github.com/obergshavefun/icap/blob/master/web/drawing.png?raw=true)
 
 # Versions
 
-Currently version 2.0 is in progress and is represented by the Github repository.  Version 1.6 is available in binary form from https://github.com/obergshavefun/icap/wiki/Releases/ICAP-1.6.zip
+Currently version 2.0 is in progress and is represented by the Github repository.  Version 1.6 is available in binary form from https://github.com/obergshavefun/icap/blob/master/web/releases/ICAP-1.6.zip?raw=true
 
 # Examples
 
-Tutorial data for version 1.6 is available from https://github.com/obergshavefun/icap/wiki/Releases/tutorial.zip
+Tutorial data for version 1.6 is available from https://github.com/obergshavefun/icap/blob/master/web/releases/tutorial.zip?raw=true
 
 Contained within the zip file is a PDF file that provides a detailed walk-through of the program.  To run the program, simply open the example input file and press the run button.
 
-In addition, an example conveyance analysis with comparison to HEC-RAS and hand calculations was performed.  The report is available at https://github.com/obergshavefun/icap/wiki/Releases/ICAP_conveyance_analysis.pdf
+In addition, an example conveyance analysis with comparison to HEC-RAS and hand calculations was performed.  The report is available at https://github.com/obergshavefun/icap/blob/master/web/releases/ICAP_conveyance_analysis.pdf?raw=true
 
 # Building ICAP
 
